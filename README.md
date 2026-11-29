@@ -11,11 +11,7 @@ I enjoy exploring Linux, experimenting with systems, learning about networks, an
 - Currently exploring C, Python, networking and system administration.
 - Prefer learning through books, experimentation and hands-on projects.
   
-🏀Outside Technology
 
-- Swimming
-- Basketball
-- Gym and fitness
   
 
 
